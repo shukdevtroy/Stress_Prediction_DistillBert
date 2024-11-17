@@ -30,6 +30,6 @@ if st.button("Predict"):
         prediction = predict_with_loaded_model([user_input])[0]
         st.write(f"Text: {prediction['text']}")
         st.write(f"Prediction: {prediction['label']}")
-        st.write(f"Confidence: {prediction['confidence']}")
+        # st.write(f"Confidence: {prediction['confidence']}")
     else:
         st.write("Please enter a sentence to predict.")
