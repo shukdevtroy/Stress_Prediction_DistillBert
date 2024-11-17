@@ -47,7 +47,7 @@ with col2:
     if st.button("Refresh"):
         st.session_state.user_input = ""
         st.session_state.prediction = None
-        st.experimental_rerun()
+        st.rerun()  # Use st.rerun() instead of st.experimental_rerun()
 
 # Display the prediction result
 if st.session_state.prediction:
