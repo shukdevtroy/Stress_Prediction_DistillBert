@@ -3,7 +3,7 @@ from transformers import DistilBertTokenizer, TFDistilBertForSequenceClassificat
 import tensorflow as tf
 
 # Load the pre-trained model and tokenizer
-model_path = 'drive-download-20241117T174204Z-001/'
+model_path = 'shukdevdatta123/Stress_Prediction_DistillBert/'
 loaded_model = TFDistilBertForSequenceClassification.from_pretrained(model_path)
 loaded_tokenizer = DistilBertTokenizer.from_pretrained(model_path)
 
